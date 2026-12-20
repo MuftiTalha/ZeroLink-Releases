@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZeroLink — Zero cross-account linking. | Anti-Detect Browser Manager</title>
+  <meta name="description" content="ZeroLink is a privacy-first anti-detect multi-profile browser manager with unique Canvas, WebGL, WebGPU, Audio, Fonts & Worker fingerprints, mobile phone proxies, CDP automation, and encrypted backups." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #05080f;
+      color: #f4f7fb;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      overflow-x: hidden;
+    }
+    .orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(95px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.45;
+    }
+    .orb-1 { width: 460px; height: 460px; top: -120px; left: -100px; background: radial-gradient(circle, #2dd4bf, transparent 70%); }
+    .orb-2 { width: 440px; height: 440px; top: 25%; right: -120px; background: radial-gradient(circle, #38bdf8, transparent 70%); }
+    .orb-3 { width: 380px; height: 380px; bottom: -120px; left: 32%; background: radial-gradient(circle, #a855f7, transparent 70%); opacity: 0.25; }
+    .glass {
+      background: rgba(15, 22, 34, 0.62);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #2dd4bf, #06b6d4);
+      color: #041917;
+      font-weight: 700;
+      box-shadow: 0 10px 30px rgba(45, 212, 191, 0.32);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.07); }
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f8fafc;
+      transition: background 0.15s ease;
+    }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.14); }
+    details summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="relative z-10 mx-auto max-w-6xl px-5 py-6">
+    <!-- Nav -->
+    <header class="glass flex flex-wrap items-center justify-between gap-4 rounded-2xl px-5 py-3.5">
+      <a href="#" class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-cyan-500 text-lg font-black text-slate-950 shadow-lg">
+          Z
+        </div>
+        <div>
+          <div class="text-base font-extrabold tracking-tight leading-none text-white">ZeroLink</div>
+          <div class="mt-0.5 text-[11px] text-slate-400">Zero cross-account linking.</div>
+        </div>
+      </a>
+      <nav class="hidden items-center gap-6 text-xs font-medium text-slate-300 md:flex">
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#pricing" class="hover:text-white">Pricing</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+        <a href="https://github.com/MuftiTalha/ZeroLink-Releases/releases" target="_blank" class="hover:text-white">Releases</a>
+      </nav>
+      <a id="nav-dl" href="https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest" target="_blank" class="btn-primary rounded-xl px-4 py-2 text-xs">
+        Download Latest
+      </a>
+    </header>
+
+    <!-- Hero -->
+    <section class="mx-auto max-w-4xl py-20 text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-teal-400/35 bg-teal-500/10 px-3.5 py-1 text-xs font-semibold text-teal-200">
+        <span class="h-2 w-2 rounded-full bg-teal-400"></span>
+        <span id="live-ver">Latest Release: v1.2.8 · Windows x64 + Android Companion</span>
+      </div>
+      <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-6xl leading-[1.1]">
+        Every Profile, Its Own
+        <span class="bg-gradient-to-r from-teal-300 via-cyan-300 to-sky-400 bg-clip-text text-transparent">
+          Real Device Identity
+        </span>
+      </h1>
+      <p class="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+        Privacy-first anti-detect multi-profile browser manager engineered for teams, eCommerce, agencies, and automation — with unique Canvas, WebGL, WebGPU, Audio, Fonts &amp; Web Worker consistency, mobile phone proxies, and encrypted local backups.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+        <a id="hero-dl" href="https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest" target="_blank" class="btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm">
+          ↓ Download ZeroLink for Windows (.exe)
+        </a>
+        <a href="https://wa.me/923339209300?text=Hi%20Mufti%20Talha%2C%20I%20want%20to%20order%20a%20ZeroLink%20license%20key." target="_blank" class="btn-glass inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold">
+          Get Pro / Agency License →
+        </a>
+      </div>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-6 text-[11px] text-slate-400">
+        <span>✓ Local-First &amp; Encrypted</span>
+        <span>✓ Chrome for Testing Engine</span>
+        <span>✓ USB ADB + Hotspot Mobile Proxies</span>
+        <span>✓ 20/20 Automated Verification Gate</span>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-12">
+      <div class="mb-10 text-center">
+        <h2 class="text-3xl font-bold text-white">Built for True Anti-Detect Isolation</h2>
+        <p class="mt-2 text-sm text-slate-400">Everything required to manage multiple accounts cleanly without cross-linking.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-teal-500/20 text-lg">🛡️</div>
+          <h3 class="text-base font-bold text-white">Coherent Device Fingerprints</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            Unique deterministic Canvas (256-px seed noise), WebGL, WebGPU adapter info, Audio, Fonts, Speech Voices, Client Hints, Screen, Timezone &amp; Web Worker parity.
+          </p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/20 text-lg">📱</div>
+          <h3 class="text-base font-bold text-white">Mobile Phone Proxies</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            Connect Android phones via <strong>USB ADB</strong> (1-click Airplane Mode IP rotation) or <strong>No-ADB Hotspot / Wi-Fi</strong> using the bundled <strong>ZeroLink Companion APK</strong>.
+          </p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20 text-lg">🔒</div>
+          <h3 class="text-base font-bold text-white">Exclusive Mobile &amp; Exit IP Lock</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            ZeroLink strictly prevents two running profiles from ever sharing the same USB phone proxy, device serial, or resolved exit IP at the same time.
+          </p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-purple-500/20 text-lg">⚡</div>
+          <h3 class="text-base font-bold text-white">Run with Sync &amp; No-Code RPA</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            Mirror clicks, typing, scrolling &amp; navigation from one leader window to followers, plus visual CDP workflows and Cookie Bot warm-up.
+          </p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20 text-lg">🔐</div>
+          <h3 class="text-base font-bold text-white">Encrypted Backups &amp; Bulk Audit</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            AES-256-GCM password-protected <code>.zlbak</code> backups with FK-safe restore, plus 1-click Bulk Fingerprint Audit with instant Re-roll FP.
+          </p>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-rose-500/20 text-lg">🔑</div>
+          <h3 class="text-base font-bold text-white">Ed25519 Licensing &amp; Auto-Updates</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">
+            Offline-verifiable signed license keys with optional Machine ID binding, built-in referral links, and direct GitHub Releases update checking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-16">
+      <div class="mb-10 text-center">
+        <h2 class="text-3xl font-bold text-white">Simple, Transparent Plans</h2>
+        <p class="mt-2 text-sm text-slate-400">Start free, upgrade anytime with an instant signed license key.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+        <div class="glass flex flex-col rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Trial</div>
+          <div class="mt-2 text-3xl font-extrabold text-white">Free</div>
+          <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
+            <li>✓ Up to <strong>10 Profiles</strong></li>
+            <li>✓ Full Anti-Detect Engine</li>
+            <li>✓ Encrypted <code>.zlbak</code> Backups</li>
+            <li>✓ Bulk Audit &amp; Sorting</li>
+          </ul>
+          <a href="https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest" target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
+            Download Free
+          </a>
+        </div>
+
+        <div class="glass relative flex flex-col rounded-2xl border-teal-400/50 p-6 ring-1 ring-teal-400/30">
+          <span class="absolute -top-3 right-5 rounded-full bg-gradient-to-r from-teal-400 to-cyan-400 px-3 py-0.5 text-[10px] font-extrabold uppercase text-slate-950">
+            Most Popular
+          </span>
+          <div class="text-xs font-bold uppercase tracking-wider text-teal-300">Pro</div>
+          <div class="mt-2 text-3xl font-extrabold text-white">50 <span class="text-sm font-medium text-slate-400">profiles</span></div>
+          <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-200">
+            <li>✓ Up to <strong>50 Profiles</strong></li>
+            <li>✓ <strong>PRO Badge</strong> beside logo</li>
+            <li>✓ <strong>Companion APK Download</strong></li>
+            <li>✓ Priority WhatsApp Support</li>
+          </ul>
+          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20PRO%20license%20(50%20profiles)." target="_blank" class="btn-primary mt-6 rounded-xl py-2.5 text-center text-xs">
+            Order PRO Key
+          </a>
+        </div>
+
+        <div class="glass flex flex-col rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-300">Agency</div>
+          <div class="mt-2 text-3xl font-extrabold text-white">250 <span class="text-sm font-medium text-slate-400">profiles</span></div>
+          <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
+            <li>✓ Up to <strong>250 Profiles</strong></li>
+            <li>✓ Companion APK &amp; RPA</li>
+            <li>✓ Run with Sync &amp; Local API</li>
+            <li>✓ 1-PC Machine ID Binding</li>
+          </ul>
+          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20AGENCY%20license%20(250%20profiles)." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
+            Order Agency Key
+          </a>
+        </div>
+
+        <div class="glass flex flex-col rounded-2xl p-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Enterprise</div>
+          <div class="mt-2 text-3xl font-extrabold text-white">Unlimited</div>
+          <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
+            <li>✓ <strong>9,999 Profiles</strong></li>
+            <li>✓ All Pro &amp; Agency Features</li>
+            <li>✓ Custom Onboarding Setup</li>
+            <li>✓ Direct Developer Support</li>
+          </ul>
+          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20ENTERPRISE%20license." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
+            Contact Sales
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mx-auto max-w-3xl py-12">
+      <h2 class="mb-8 text-center text-3xl font-bold text-white">Frequently Asked Questions</h2>
+      <div class="space-y-3">
+        <details class="glass rounded-2xl p-5" open>
+          <summary class="flex cursor-pointer items-center justify-between text-sm font-semibold text-white">
+            <span>Why does ZeroLink download Chrome for Testing?</span>
+            <span class="text-teal-300">+</span>
+          </summary>
+          <p class="mt-3 text-xs leading-relaxed text-slate-300">
+            Standard branded Google Chrome restricts <code>--load-extension</code>. Chrome for Testing is Google's official clean Chromium build that loads ZeroLink's per-profile anti-detect fingerprint engine cleanly without restrictions.
+          </p>
+        </details>
+        <details class="glass rounded-2xl p-5">
+          <summary class="flex cursor-pointer items-center justify-between text-sm font-semibold text-white">
+            <span>How do I activate my Pro / Agency license key?</span>
+            <span class="text-teal-300">+</span>
+          </summary>
+          <p class="mt-3 text-xs leading-relaxed text-slate-300">
+            Open ZeroLink → click <strong>Account</strong> in the left sidebar → paste your signed <code>ZL-...</code> license key → click <strong>Activate</strong>. Your active plan badge appears immediately next to the ZeroLink logo.
+          </p>
+        </details>
+        <details class="glass rounded-2xl p-5">
+          <summary class="flex cursor-pointer items-center justify-between text-sm font-semibold text-white">
+            <span>Can I use my Android phone as a mobile proxy?</span>
+            <span class="text-teal-300">+</span>
+          </summary>
+          <p class="mt-3 text-xs leading-relaxed text-slate-300">
+            Yes! ZeroLink supports both <strong>USB ADB</strong> (with 1-click IP rotation) and <strong>No-ADB Hotspot / Wi-Fi / Tethering</strong>. Pro/Agency/Enterprise users can download <strong>ZeroLink Companion APK</strong> directly from the Proxies page.
+          </p>
+        </details>
+        <details class="glass rounded-2xl p-5">
+          <summary class="flex cursor-pointer items-center justify-between text-sm font-semibold text-white">
+            <span>Where are my profiles, cookies, and proxies stored?</span>
+            <span class="text-teal-300">+</span>
+          </summary>
+          <p class="mt-3 text-xs leading-relaxed text-slate-300">
+            100% locally on your PC in an isolated SQLite database with encrypted proxy credentials (OS keychain) and optional AES-256-GCM <code>.zlbak</code> encrypted backups.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-12 border-t border-white/10 py-8 text-center text-xs text-slate-400">
+      <div class="font-semibold text-white">Developed by Mufti Talha Ludhianvi</div>
+      <div class="mt-1 text-[11px] text-slate-400">
+        Software Engineer · AI Automation &amp; Digital Growth Expert · Founder @ Oud Al Meraj
+      </div>
+      <div class="mt-4 flex flex-wrap items-center justify-center gap-4 text-[11px]">
+        <a href="https://oudalmeraj.pk" target="_blank" class="hover:text-teal-300">oudalmeraj.pk</a>
+        <a href="https://oudalmeraj.com" target="_blank" class="hover:text-teal-300">oudalmeraj.com</a>
+        <a href="https://luxodor.uk" target="_blank" class="hover:text-teal-300">luxodor.uk</a>
+        <a href="https://luxodor.pk" target="_blank" class="hover:text-teal-300">luxodor.pk</a>
+        <a href="https://wa.me/923339209300" target="_blank" class="hover:text-emerald-300">WhatsApp</a>
+        <a href="mailto:Talhahmufti@gmail.com" class="hover:text-sky-300">Talhahmufti@gmail.com</a>
+      </div>
+      <div class="mt-4 text-[10.5px] text-slate-500">© 2026 ZeroLink · All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (async function () {
+      try {
+        const res = await fetch('https://api.github.com/repos/MuftiTalha/ZeroLink-Releases/releases/latest');
+        if (!res.ok) return;
+        const data = await res.json();
+        const tag = data.tag_name || '';
+        const exe = (data.assets || []).find((a) => a.name && a.name.endsWith('.exe'));
+        if (tag) {
+          document.getElementById('live-ver').textContent =
+            'Latest Release: ' + tag + ' · Windows x64 + Android Companion';
+        }
+        if (exe && exe.browser_download_url) {
+          document.getElementById('hero-dl').href = exe.browser_download_url;
+          document.getElementById('nav-dl').href = exe.browser_download_url;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
