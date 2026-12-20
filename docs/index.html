@@ -166,14 +166,39 @@
 
     <!-- Pricing -->
     <section id="pricing" class="py-16">
-      <div class="mb-10 text-center">
+      <div class="mb-8 text-center">
         <h2 class="text-3xl font-bold text-white">Simple, Transparent Plans</h2>
         <p class="mt-2 text-sm text-slate-400">Start free, upgrade anytime with an instant signed license key.</p>
+
+        <!-- Monthly / Yearly Toggle -->
+        <div class="mt-6 inline-flex items-center gap-3 rounded-2xl border border-white/15 bg-black/40 p-1.5 backdrop-blur-md">
+          <button
+            id="bill-monthly"
+            type="button"
+            onclick="setBilling('monthly')"
+            class="rounded-xl px-5 py-2 text-xs font-bold transition bg-gradient-to-r from-teal-400 to-cyan-400 text-slate-950"
+          >
+            Monthly
+          </button>
+          <button
+            id="bill-yearly"
+            type="button"
+            onclick="setBilling('yearly')"
+            class="inline-flex items-center gap-1.5 rounded-xl px-5 py-2 text-xs font-bold transition text-slate-300 hover:text-white"
+          >
+            Yearly
+            <span class="rounded-full bg-amber-400/20 px-2 py-0.5 text-[10px] font-extrabold text-amber-300 border border-amber-400/35">
+              30% OFF
+            </span>
+          </button>
+        </div>
       </div>
+
       <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
         <div class="glass flex flex-col rounded-2xl p-6">
           <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Trial</div>
           <div class="mt-2 text-3xl font-extrabold text-white">Free</div>
+          <div class="mt-1 text-[11px] text-slate-400">Forever free starter tier</div>
           <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
             <li>✓ Up to <strong>10 Profiles</strong></li>
             <li>✓ Full Anti-Detect Engine</li>
@@ -190,43 +215,55 @@
             Most Popular
           </span>
           <div class="text-xs font-bold uppercase tracking-wider text-teal-300">Pro</div>
-          <div class="mt-2 text-3xl font-extrabold text-white">50 <span class="text-sm font-medium text-slate-400">profiles</span></div>
+          <div class="mt-2 flex items-baseline gap-1">
+            <span id="price-pro" class="text-3xl font-extrabold text-white">$1</span>
+            <span class="text-sm font-medium text-slate-400">/month</span>
+          </div>
+          <div id="sub-pro" class="mt-1 text-[11px] text-slate-400">Billed monthly · 50 profiles</div>
           <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-200">
             <li>✓ Up to <strong>50 Profiles</strong></li>
             <li>✓ <strong>PRO Badge</strong> beside logo</li>
             <li>✓ <strong>Companion APK Download</strong></li>
             <li>✓ Priority WhatsApp Support</li>
           </ul>
-          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20PRO%20license%20(50%20profiles)." target="_blank" class="btn-primary mt-6 rounded-xl py-2.5 text-center text-xs">
+          <a id="cta-pro" href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20PRO%20Monthly%20(%241%2Fmonth%2C%2050%20profiles)." target="_blank" class="btn-primary mt-6 rounded-xl py-2.5 text-center text-xs">
             Order PRO Key
           </a>
         </div>
 
         <div class="glass flex flex-col rounded-2xl p-6">
           <div class="text-xs font-bold uppercase tracking-wider text-sky-300">Agency</div>
-          <div class="mt-2 text-3xl font-extrabold text-white">250 <span class="text-sm font-medium text-slate-400">profiles</span></div>
+          <div class="mt-2 flex items-baseline gap-1">
+            <span id="price-agency" class="text-3xl font-extrabold text-white">$3</span>
+            <span class="text-sm font-medium text-slate-400">/month</span>
+          </div>
+          <div id="sub-agency" class="mt-1 text-[11px] text-slate-400">Billed monthly · 250 profiles</div>
           <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
             <li>✓ Up to <strong>250 Profiles</strong></li>
             <li>✓ Companion APK &amp; RPA</li>
             <li>✓ Run with Sync &amp; Local API</li>
             <li>✓ 1-PC Machine ID Binding</li>
           </ul>
-          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20AGENCY%20license%20(250%20profiles)." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
+          <a id="cta-agency" href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20AGENCY%20Monthly%20(%243%2Fmonth%2C%20250%20profiles)." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
             Order Agency Key
           </a>
         </div>
 
         <div class="glass flex flex-col rounded-2xl p-6">
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Enterprise</div>
-          <div class="mt-2 text-3xl font-extrabold text-white">Unlimited</div>
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Unlimited</div>
+          <div class="mt-2 flex items-baseline gap-1">
+            <span id="price-unlimited" class="text-3xl font-extrabold text-white">$9</span>
+            <span class="text-sm font-medium text-slate-400">/month</span>
+          </div>
+          <div id="sub-unlimited" class="mt-1 text-[11px] text-slate-400">Billed monthly · 9,999 profiles</div>
           <ul class="mt-5 flex-1 space-y-2.5 text-xs text-slate-300">
-            <li>✓ <strong>9,999 Profiles</strong></li>
+            <li>✓ <strong>Unlimited (9,999) Profiles</strong></li>
             <li>✓ All Pro &amp; Agency Features</li>
             <li>✓ Custom Onboarding Setup</li>
             <li>✓ Direct Developer Support</li>
           </ul>
-          <a href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20ENTERPRISE%20license." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
-            Contact Sales
+          <a id="cta-unlimited" href="https://wa.me/923339209300?text=Assalamu%20Alaikum%2C%20I%20want%20to%20order%20ZeroLink%20UNLIMITED%20Monthly%20(%249%2Fmonth)." target="_blank" class="btn-glass mt-6 rounded-xl py-2.5 text-center text-xs font-semibold">
+            Order Unlimited Key
           </a>
         </div>
       </div>
@@ -294,6 +331,46 @@
   </div>
 
   <script>
+    function setBilling(mode) {
+      const isYearly = mode === 'yearly';
+      const btnM = document.getElementById('bill-monthly');
+      const btnY = document.getElementById('bill-yearly');
+      const activeCls = 'rounded-xl px-5 py-2 text-xs font-bold transition bg-gradient-to-r from-teal-400 to-cyan-400 text-slate-950';
+      const idleCls = 'rounded-xl px-5 py-2 text-xs font-bold transition text-slate-300 hover:text-white';
+      btnM.className = isYearly ? idleCls : activeCls;
+      btnY.className = (isYearly ? activeCls : idleCls) + ' inline-flex items-center gap-1.5';
+
+      const plans = [
+        { id: 'pro', name: 'PRO', monthly: 1, profiles: '50 profiles' },
+        { id: 'agency', name: 'AGENCY', monthly: 3, profiles: '250 profiles' },
+        { id: 'unlimited', name: 'UNLIMITED', monthly: 9, profiles: '9,999 profiles' },
+      ];
+      plans.forEach((p) => {
+        const priceEl = document.getElementById('price-' + p.id);
+        const subEl = document.getElementById('sub-' + p.id);
+        const ctaEl = document.getElementById('cta-' + p.id);
+        if (isYearly) {
+          const discountedMonthly = (p.monthly * 0.7).toFixed(2);
+          const yearlyTotal = (p.monthly * 12 * 0.7).toFixed(2);
+          const saveAmount = (p.monthly * 12 * 0.3).toFixed(2);
+          priceEl.textContent = '$' + discountedMonthly;
+          subEl.innerHTML =
+            '<span class="text-emerald-300 font-semibold">$' + yearlyTotal + '/year</span> · Save $' + saveAmount + ' (30% off)';
+          const msg =
+            'Assalamu Alaikum, I want to order ZeroLink ' + p.name +
+            ' Yearly ($' + yearlyTotal + '/year — 30% OFF, ' + p.profiles + ').';
+          ctaEl.href = 'https://wa.me/923339209300?text=' + encodeURIComponent(msg);
+        } else {
+          priceEl.textContent = '$' + p.monthly;
+          subEl.textContent = 'Billed monthly · ' + p.profiles;
+          const msg =
+            'Assalamu Alaikum, I want to order ZeroLink ' + p.name +
+            ' Monthly ($' + p.monthly + '/month, ' + p.profiles + ').';
+          ctaEl.href = 'https://wa.me/923339209300?text=' + encodeURIComponent(msg);
+        }
+      });
+    }
+
     (async function () {
       try {
         const res = await fetch('https://api.github.com/repos/MuftiTalha/ZeroLink-Releases/releases/latest');
